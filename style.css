@@ -1,0 +1,208 @@
+:root {
+    --bg:rgb(221, 221, 220);
+    --orange:#7f4621;
+    --color3: #ff7c24;
+    --text: rgb(239, 239, 236);
+    --maintext: #ffffff;
+    --subtext: rgb(206, 196, 194);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    scrollbar-width: none;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: radial-gradient(circle at top, #3e3c3a, #3e3c3a);
+    
+}
+
+/*PARTE DA CABEÇA*/
+.nav{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 16px 0;
+    z-index: 3;
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    gap:24px;
+    background: var(--orange);
+    padding: 12px 24px;
+    border-radius: 16px 16px 16px 16px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: color 0.5s ease-out;
+    transition: font 0.5 ease-out;
+}
+
+.menu a:hover{
+    transform: translateY(-4);
+    color: var(--maintext);
+    font-size: 18px;
+}
+
+.cabeca{
+    position: relative;
+    min-height: 80vh;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    height: 700px;
+}
+
+.img-bg{
+    background: url(./images/imagem_principal.png) center/cover no-repeat;
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+
+}
+
+.topo h1{
+    margin-top: 50px;
+    color: #ffffff !important;
+    font-size: 70px;
+    text-shadow: 0px 2px 3px black;
+}
+
+.topo p{
+    margin-top: 50px;
+    color: var(--subtext);
+    font-size: 23px;
+}
+
+.topo{
+    position: relative;
+    z-index: 3;
+    align-items: center;
+    padding: 39px;
+    margin-top: 26px;
+    border-radius: 12px;
+    height: 600px;
+}
+
+/*PARTE DO CORPO*/
+
+.section{
+    padding: 40px 12px;
+}
+
+.container{
+    margin: 30px 70px;
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+.texto h3{
+    color: var(--color3);
+    font-size: 30px;
+}
+.texto{
+    color: var(--subtext);
+    font-size: 27px;
+}
+
+.container5{
+    text-align: center;
+}
+
+.texto5 p{
+    font-size: 25px;
+    color: var(--subtext);
+}
+
+
+.container5 h2{
+    color: var(--maintext);
+    font-size: 38px;
+}
+
+.container5 .imagem{
+    text-align: center;
+}
+
+.texto{
+    flex: 1;
+    text-align: left;
+}
+.container .imagem2{
+    width: 1px;
+    
+}
+
+.container .texto{
+     max-width: 700px;
+}
+
+.container .texto h2{
+    margin-bottom: 10px;
+}
+
+.texto h2{
+    font-size: 38px;
+    color:var(--maintext)
+}
+
+.imagem{
+    flex: 1;
+    text-align: right;
+}
+/**/
+
+
+
+
+
+/*PARTE DO PES*/
+
+.footer{
+    background: #ff893a;
+    text-align: center;
+    padding: 24px;
+    margin-top: 40px;
+}
+
+/*CONFIGURACAO PARA CELULARES*/
+
+@media (max-width:600px){
+    .container{
+        flex-direction: column;
+    }
+
+    .menu{
+        gap: 12px;
+        padding: 8px 12px;
+        border-radius: 12px 12px 12px 12px;
+    }
+
+    .menu a{
+        font-size: 14px;
+        padding: 4px 6px;
+    }
+
+    .nav{
+        padding: 8px 0px;
+    }
+
+    .topo h1{
+        font-size: 60px;
+    }
+
+    .imagem{
+        text-align: center;
+    }
+}
